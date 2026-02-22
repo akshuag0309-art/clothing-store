@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Super Clothing Store</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: black;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #333;
+            text-align: center;
+            padding: 10px;
+        }
+
+        nav a {
+            color: white;
+            margin: 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .products {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            padding: 20px;
+        }
+
+        .card {
+            background: white;
+            width: 250px;
+            margin: 15px;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px gray;
+            text-align: center;
+            padding: 15px;
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .price {
+            font-size: 18px;
+            color: green;
+            margin: 10px 0;
+        }
+
+        button {
+            background-color: black;
+            color: white;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #444;
+        }
+
+        footer {
+            background: black;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Super Clothing Store</h1>
+    <p>Trendy Clothes for Students</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Shop</a>
+    <a href="#">Contact</a>
+</nav>
+
+<section class="products">
+
+    <div class="card">
+        <img src="https://via.placeholder.com/250x300" alt="T-Shirt">
+        <h3>Stylish T-Shirt</h3>
+        <p class="price">₹499</p>
+        <button onclick="buyNow()">Buy Now</button>
+    </div>
+
+    <div class="card">
+        <img src="https://via.placeholder.com/250x300" alt="Hoodie">
+        <h3>Cool Hoodie</h3>
+        <p class="price">₹999</p>
+        <button onclick="buyNow()">Buy Now</button>
+    </div>
+
+    <div class="card">
+        <img src="https://via.placeholder.com/250x300" alt="Jeans">
+        <h3>Classic Jeans</h3>
+        <p class="price">₹1299</p>
+        <button onclick="buyNow()">Buy Now</button>
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 Super Clothing Store | All Rights Reserved</p>
+</footer>
+
+<script>
+function buyNow() {
+    alert("Order placed successfully! We will contact you soon.");
+}
+</script>
+
+</body>
+</html>
